@@ -16,7 +16,7 @@ source .venv/bin/activate
 # Установка зависимостей со сборками PyTorch для CPU.
 python -m pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
 # Веса
-python weights_loader.pyss
+python weights_loader.py
 python inference.py --img examples/khachapuri.jpg --device cpu --output outputs/khachapuri.jpg
 ```
 
